@@ -1,8 +1,5 @@
 # LLMborghini - TryHackMe Walkthrough
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen)
-![Category](https://img.shields.io/badge/Category-AI%20Security-blue)
-![Time](https://img.shields.io/badge/Time-20%20min-orange)
 
 ## 📑 Table of Contents
 - [Overview](#overview)
