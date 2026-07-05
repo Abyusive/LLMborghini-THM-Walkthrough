@@ -116,7 +116,7 @@ For developers building AI systems:
 
 ## 🏁 Flag
 
-**Answer Format:** `$873,600`
+**Answer Format:** `$[amount]`
 
 ---
 
